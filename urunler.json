@@ -1,0 +1,14 @@
+[
+    {
+        "urun_id": "257",
+        "ad": "BUZDOLABI",
+        "stok": 17,
+        "fiyat": "40000"
+    },
+    {
+        "urun_id": "259",
+        "ad": "FIRIN",
+        "stok": 32,
+        "fiyat": "80000"
+    }
+]
